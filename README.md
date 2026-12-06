@@ -1,4 +1,4 @@
-[index.html.html](https://github.com/user-attachments/files/35942614/index.html.html)
+[index.html(https://github.com/user-attachments/files/35942614/index.html)
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
